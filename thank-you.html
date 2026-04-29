@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Thank You! | Sweet Confetti Personalized Gifts</title>
+<meta name="description" content="Thank you for your order request — we'll be in touch shortly!" />
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="https://sweetconfettigifts.com/thank-you.html" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="noise"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">S<em>·</em>C</span>
+      <span class="logo-text">Sweet Confetti</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Order</a>
+    </nav>
+    <a href="contact.html" class="btn btn-pill nav-cta">Order Now</a>
+    <button class="hamburger" aria-label="Open menu" onclick="document.body.classList.toggle('menu-open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Order</a>
+  </div>
+</header>
+
+<section class="page-hero" style="padding:120px 0 100px;">
+  <div class="container" style="max-width:760px;">
+    <p class="kicker">— Confirmation</p>
+    <h1 class="display-2">Thank you! <em>Order request received.</em></h1>
+    <p>We'll review your details and get back to you within 24 hours with a quote and any clarifying questions. In the meantime, follow along on Instagram for daily peeks at what's coming out of the kitchen.</p>
+    <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap; justify-content:center;">
+      <a href="index.html" class="btn btn-ghost">← Back to home</a>
+      <a href="https://www.instagram.com/sweetconfetti_inc" target="_blank" rel="noopener" class="btn btn-primary">Follow on Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="foot-brand">
+      <span class="logo-mark big">S<em>·</em>C</span>
+      <p>Sweet Confetti Personalized Gifts</p>
+      <p class="muted">Gurnee, Illinois · Serving Chicago &amp; the North Shore</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Order</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="https://www.instagram.com/sweetconfetti_inc" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/SweetConfettiGifts" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.threads.net/@sweetconfetti_inc" target="_blank" rel="noopener">Threads</a>
+      <a href="contact.html">Email Us</a>
+    </div>
+    <div>
+      <h4>The Fine Print</h4>
+      <p class="muted small">A 50% non-refundable deposit is required to secure your order date.</p>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© <span id="yr"></span> Sweet Confetti Personalized Gifts. Crafted with love in Gurnee, IL.</span>
+    <span class="muted small">Site by Sweet Confetti</span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
